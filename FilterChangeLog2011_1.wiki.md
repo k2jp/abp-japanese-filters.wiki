@@ -1,6 +1,6 @@
 # 2011年第１四半期の更新履歴(ChangeLog in the first quarter of 2011)
-  * [今月の更新履歴はこちら（ChangeLog of the month）](https://code.google.com/p/adblock-plus-japanese-filter/wiki/FilterChangeLog)
-  * [その他、更新履歴等（Other changelog, etc）](https://code.google.com/p/adblock-plus-japanese-filter/w/list)
+  * [今月の更新履歴はこちら（ChangeLog of the month）](https://github.com/k2jp/abp-japanese-filters/wiki/FilterChangeLog)
+  * [その他、更新履歴等（Other changelog, etc）](https://github.com/k2jp/abp-japanese-filters/wiki)
 
 |**更新日 (Update)**|**内容 (Detail)**|
 |:---------------------|:------------------|
@@ -495,7 +495,7 @@
 |2011-01-02 Sun        |adListing のバリエーションを追加（Added missing "adListing" blockers reported by **izumi**.）<br />● `*`/adListings-<br />● `*`/adListings.<br />● `*`/adListings/<br />● `*`/adListings`_`|
 |2011-01-01 Sat        |1x1画像をブロック（Block 1x1 image, probably tracking beacon.）<br />● `|``|`img.com.com/b.$image<br />● `|``|`adlog.com.com`^`|
 
-  * [今月の更新履歴はこちら（ChangeLog of the month）](https://code.google.com/p/adblock-plus-japanese-filter/wiki/FilterChangeLog)
-  * [その他、更新履歴等（Other changelog, etc）](https://code.google.com/p/adblock-plus-japanese-filter/w/list)
+  * [今月の更新履歴はこちら（ChangeLog of the month）](https://github.com/k2jp/abp-japanese-filters/wiki/FilterChangeLog)
+  * [その他、更新履歴等（Other changelog, etc）](https://github.com/k2jp/abp-japanese-filters/wiki)
 
 ここ（Wiki）にコメントしても最下部までのスクロールが遠すぎて<font color='red'>気付けません</font><br /> -> 代わりに **[Issue](https://code.google.com/p/adblock-plus-japanese-filter/issues/list)** を使ってください

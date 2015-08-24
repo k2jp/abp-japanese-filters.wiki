@@ -1,6 +1,6 @@
 # 2010年の更新履歴(Change Logs in 2010)
-  * [今月の更新履歴はこちら（ChangeLog of the month）](https://code.google.com/p/adblock-plus-japanese-filter/wiki/FilterChangeLog)
-  * [その他、更新履歴等（Other changelog, etc）](https://code.google.com/p/adblock-plus-japanese-filter/w/list)
+  * [今月の更新履歴はこちら（ChangeLog of the month）](https://github.com/k2jp/abp-japanese-filters/wiki/FilterChangeLog)
+  * [その他、更新履歴等（Other changelog, etc）](https://github.com/k2jp/abp-japanese-filters/wiki)
 
 |**更新日(Date)**|**内容(Detail)**|
 |:------------------|:-----------------|
@@ -515,7 +515,7 @@
 |2010-01-01         |サイト別フィルタに以下を追加<br />● sophia-it.com,sophia-it.com.nyud.net<code>#</code><code>#</code>.adtx<br />● sophia-it.com,sophia-it.com.nyud.net<code>#</code><code>#</code>.shin3<br />● sophia-it.com,sophia-it.com.nyud.net<code>#</code><code>#</code><code>*</code>[class<code>^</code>="banner"]<br />● <code>|</code><code>|</code>so-net.ne.jp/tv/advertisement/<br />● <code>|</code><code>|</code>so-net.ne.jp.nyud.net/tv/advertisement/<br />● e-words.jp,e-words.jp.nyud.net<code>#</code><code>#</code>div.ladsby<br />● e-words.jp,e-words.jp.nyud.net<code>#</code><code>#</code>div.ladsby <code>~</code> table<br />● <code>|</code><code>|</code>e-words.jp/adcom.<br />● <code>|</code><code>|</code>e-words.jp.nyud.net/adcom.<br />● <code>|</code><code>|</code>vector.co.jp/vpack/<code>*</code>banner<br />● <code>|</code><code>|</code>vector.co.jp.nyud.net/vpack/<code>*</code>banner|
 |2010-01-01         |汎用フィルタに以下を追加<br />● <code>|</code><code>|</code>advertising.com/$third-party<br />● <code>|</code><code>|</code>advertising.com.nyud.net/$third-party|
 
-  * [今月の更新履歴はこちら（ChangeLog of the month）](https://code.google.com/p/adblock-plus-japanese-filter/wiki/FilterChangeLog)
-  * [その他、更新履歴等（Other changelog, etc）](https://code.google.com/p/adblock-plus-japanese-filter/w/list)
+  * [今月の更新履歴はこちら（ChangeLog of the month）](https://github.com/k2jp/abp-japanese-filters/wiki/FilterChangeLog)
+  * [その他、更新履歴等（Other changelog, etc）](https://github.com/k2jp/abp-japanese-filters/wiki)
 
 ここ（Wiki）にコメントしても最下部までのスクロールが遠すぎて<font color='red'>気付けません</font><br /> -> 代わりに **[Issue](https://code.google.com/p/adblock-plus-japanese-filter/issues/list)** を使ってください

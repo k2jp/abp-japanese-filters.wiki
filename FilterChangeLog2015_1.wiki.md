@@ -1,6 +1,6 @@
 # 2015年上期の更新履歴(ChangeLog in the first half of 2015)
-  * [今月の更新履歴（ChangeLog of the month）](https://code.google.com/p/adblock-plus-japanese-filter/wiki/FilterChangeLog)
-  * [その他、更新履歴等（Other changelog, etc）](https://code.google.com/p/adblock-plus-japanese-filter/w/list)
+  * [今月の更新履歴（ChangeLog of the month）](https://github.com/k2jp/abp-japanese-filters/wiki/FilterChangeLog)
+  * [その他、更新履歴等（Other changelog, etc）](https://github.com/k2jp/abp-japanese-filters/wiki)
 
 |**更新日 (Update)**|**内容 (Detail)**|
 |:---------------------|:------------------|
@@ -40,7 +40,7 @@
 |2015-01-04            |dealply.com や superfish.com に通じ、サブドメインで IP アドレスを共用している dealply.com、tlscdn.com、824js.info、bkatjs.info、cdnbd.net、crbfjs.info、crdrdpjs.info、elexjs.info、jaxzjs.info、linkuryjs.info、midnightjs.net、ssfiles.com の別名ドメインをブロック（Block an alias domains of dealply.com, tlscdn.com, 824js.info, bkatjs.info, cdnbd.net, crbfjs.info, crdrdpjs.info, elexjs.info, jaxzjs.info, linkuryjs.info, midnightjs.net and ssfiles.com, sharing the same IP on subdomains, leading to dealply.com and superfish.com）<br />● `|``|`info/dealdo/event-report?`$`third-party -> /dealdo/event-report?`$`third-party<br />● /e?type`^``$`third-party<br />● `|``|`info/`*`/javascript.js?hid=`$`third-party -> /javascript.js`^``$`script,third-party<br />● `|``|`info/opt`_`content.js?`*`partner=`$`third-party -> /opt`_`content.js`^``$`script,third-party<br />● `|``|`autotjs.info`^`<br />● `|``|`bestoffersjs.info`^`<br />● `|``|`bobrjs.info`^`<br />● `|``|`dcbfjs.info`^`<br />● `|``|`dialjssearch.me`^`<br />● `|``|`dropinsavingsjs.info`^`<br />● `|``|`fututbjs.info`^`<br />● `|``|`hahojs.info`^`<br />● `|``|`iabfjs.info`^`<br />● `|``|`imedjs.info`^`<br />● `|``|`imitinjs.info`^`<br />● `|``|`krbfjs.info`^`<br />● `|``|`kuryoaspjs.info`^`<br />● `|``|`kurysbjs.info`^`<br />● `|``|`megainjs.info`^`<br />● `|``|`mntrlfjs.info`^`<br />● `|``|`mntrtbjs.info`^`<br />● `|``|`netajs.info`^`<br />● `|``|`obvdjs.info`^`<br />● `|``|`pderjs.info`^`<br />● `|``|`phodojs.info`^`<br />● `|``|`pricejs.net`^` -> `|``|`pricejs.<br />● `|``|`realjs.info`^`<br />● `|``|`redsinjs.info`^`<br />● `|``|`requestautocomplete.com`^`<br />● `|``|`rklyjs.info`^`<br />● `|``|`sbitinjs.info`^`<br />● `|``|`sgbfjs.info`^`<br />● `|``|`sgpctrjs.info`^`<br />● `|``|`shakjs.info`^`<br />● `|``|`shaktbjs.info`^`<br />● `|``|`spigpcjs.info`^`<br />● `|``|`storepm.com`^`<br />● `|``|`swebdpjs.info`^`<br />● `|``|`trustedwebjs.info`^`<br />● `|``|`vbatdpjs.info`^`<br />● `|``|`vbattbjs.info`^`<br />● `|``|`vizejs.info`^`|
 |2015-01-04            |/gsrs`^``$`script,third-party の別名フィルタを追加（Added an alias filter of /gsrs`^``$`script,third-party.）<br />● `|``|`apiappenableinfo-a.akamaihd.net`^`|
 
-  * [今月の更新履歴（ChangeLog of the month）](https://code.google.com/p/adblock-plus-japanese-filter/wiki/FilterChangeLog)
-  * [その他、更新履歴等（Other changelog, etc）](https://code.google.com/p/adblock-plus-japanese-filter/w/list)
+  * [今月の更新履歴（ChangeLog of the month）](https://github.com/k2jp/abp-japanese-filters/wiki/FilterChangeLog)
+  * [その他、更新履歴等（Other changelog, etc）](https://github.com/k2jp/abp-japanese-filters/wiki)
 
 ここ（Wiki）にコメントしても最下部までのスクロールが遠すぎて<font color='red'>気付けません</font><br /> -> 代わりに **[Issue](https://code.google.com/p/adblock-plus-japanese-filter/issues/list)** を使ってください

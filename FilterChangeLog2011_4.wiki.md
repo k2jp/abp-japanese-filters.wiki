@@ -1,6 +1,6 @@
 # 2011年第４四半期の更新履歴(ChangeLog in the last quarter of 2011)
-  * [今月の更新履歴はこちら（ChangeLog of the month）](https://code.google.com/p/adblock-plus-japanese-filter/wiki/FilterChangeLog)
-  * [その他、更新履歴等（Other changelog, etc）](https://code.google.com/p/adblock-plus-japanese-filter/w/list)
+  * [今月の更新履歴はこちら（ChangeLog of the month）](https://github.com/k2jp/abp-japanese-filters/wiki/FilterChangeLog)
+  * [その他、更新履歴等（Other changelog, etc）](https://github.com/k2jp/abp-japanese-filters/wiki)
 
 |**更新日 (Update)**|**内容 (Detail)**|
 |:---------------------|:------------------|
@@ -537,7 +537,7 @@
 |2011-10-01            |ポップアップ広告のランディングページにあるオブジェクトをブロック（Block popup AD landing page objects.）<br />● `|``|`partypoker.com`^`|
 |2011-10-01            |不具合を避けるため、**パラノイド\*フィルタ購読に移動（Moved to the**paranoid**subscription to avoid frequent false positives.）**<br />● @@/jquery.form.track.changes.$script<br />● @@`|``|`amazon.`*`/shiptrack/<br />● @@`|``|`clustrmaps.com/stats/$first-party<br />● @@`|``|`data.jma.go.jp`^``*`/stats<br />● @@`|``|`tbs.co.jp`^``*``_`stats.$stylesheet<br />● &tracking=$third-party<br />● -stats-<br />● -stats.<br />● -stats/<br />● -stats`_`<br />● -track-<br />● -track.<br />● -track/<br />● -track`_`<br />● -tracker-<br />● -tracker.<br />● -tracker/<br />● -tracker`_`<br />● -tracking-<br />● -tracking.<br />● -tracking/<br />● -tracking`_`<br />● .stats-<br />● .stats.<br />● .stats/<br />● .stats`_`<br />● .track-<br />● .track.<br />● .track/<br />● .track`_`<br />● .tracker-$domain=~tracker-software.com<br />● .tracker.<br />● .tracker/<br />● .tracker`_`<br />● .tracking-<br />● .tracking.<br />● .tracking/<br />● .tracking`_`<br />● /`_`tracker.<br />● /stats-<br />● /stats.<br />● /stats/`*`<br />● /stats?<br />● /stats`_`<br />● /track-<br />● /track.<br />● /track/`*`<br />● /track`_`<br />● /tracker-<br />● /tracker.$domain=~dominos.com<br />● /trackers.<br />● /tracker/`*`$domain=~dominos.com<br />● /tracker`_`<br />● /trackers/`*`<br />● /tracking-<br />● /tracking.<br />● /tracking/`*`<br />● /tracking`_`<br />● ?tracking=$third-party<br />● `_`stats-<br />● `_`stats.<br />● `_`stats/<br />● `_`stats`_`<br />● `_`track-<br />● `_`track.<br />● `_`track/<br />● ! False positives at iGoogle are reported via Issue Reports.）<br />● 2011-09-07<br />● `_`track`_`$domain=~gmodules.com`|`~google.com`|`~google.co.jp<br />● `_`tracker-<br />● `_`tracker.$domain=~google.com`|`~google.co.jp<br />● `_`tracker/<br />● `_`tracker`_`<br />● `_`tracking-<br />● `_`tracking.<br />● `_`tracking/<br />● `_`tracking`_`<br />● `|``|`log.<br />● `|``|`pixel.<br />● `|``|`stats.<br />● `|``|`statistics.<br />● `|``|`track.<br />● `|``|`tracker.<br />● `|``|`tracking.|
 
-  * [今月の更新履歴はこちら（ChangeLog of the month）](https://code.google.com/p/adblock-plus-japanese-filter/wiki/FilterChangeLog)
-  * [その他、更新履歴等（Other changelog, etc）](https://code.google.com/p/adblock-plus-japanese-filter/w/list)
+  * [今月の更新履歴はこちら（ChangeLog of the month）](https://github.com/k2jp/abp-japanese-filters/wiki/FilterChangeLog)
+  * [その他、更新履歴等（Other changelog, etc）](https://github.com/k2jp/abp-japanese-filters/wiki)
 
 ここ（Wiki）にコメントしても最下部までのスクロールが遠すぎて<font color='red'>気付けません</font><br /> -> 代わりに **[Issue](https://code.google.com/p/adblock-plus-japanese-filter/issues/list)** を使ってください

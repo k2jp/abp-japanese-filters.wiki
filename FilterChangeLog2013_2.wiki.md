@@ -1,6 +1,6 @@
 # 2013年下期の更新履歴(ChangeLog in the second half of 2013)
-  * [今月の更新履歴（ChangeLog of the month）](https://code.google.com/p/adblock-plus-japanese-filter/wiki/FilterChangeLog)
-  * [その他、更新履歴等（Other changelog, etc）](https://code.google.com/p/adblock-plus-japanese-filter/w/list)
+  * [今月の更新履歴（ChangeLog of the month）](https://github.com/k2jp/abp-japanese-filters/wiki/FilterChangeLog)
+  * [その他、更新履歴等（Other changelog, etc）](https://github.com/k2jp/abp-japanese-filters/wiki)
 
 |**更新日 (Update)**|**内容 (Detail)**|
 |:---------------------|:------------------|
@@ -239,7 +239,7 @@
 |2013-07-08            |パラノイドフィルタで livefyre.com の別名ドメインをブロック（Block an alias domain of livefyre.com, with the paranoid subscription.）<br />● `|``|`fyre.co`^``$`third-party|
 |2013-07-08            |サードパーティの iframe 広告をブロック（Block third-party iframe ADs.）<br />● `|``|`aolcdn.com`^``*`/banner/|
 
-  * [今月の更新履歴（ChangeLog of the month）](https://code.google.com/p/adblock-plus-japanese-filter/wiki/FilterChangeLog)
-  * [その他、更新履歴等（Other changelog, etc）](https://code.google.com/p/adblock-plus-japanese-filter/w/list)
+  * [今月の更新履歴（ChangeLog of the month）](https://github.com/k2jp/abp-japanese-filters/wiki/FilterChangeLog)
+  * [その他、更新履歴等（Other changelog, etc）](https://github.com/k2jp/abp-japanese-filters/wiki)
 
 ここ（Wiki）にコメントしても最下部までのスクロールが遠すぎて<font color='red'>気付けません</font><br /> -> 代わりに **[Issue](https://code.google.com/p/adblock-plus-japanese-filter/issues/list)** を使ってください

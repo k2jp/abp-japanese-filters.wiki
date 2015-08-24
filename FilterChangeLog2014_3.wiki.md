@@ -1,6 +1,6 @@
 # 2014年第３四半期の更新履歴(ChangeLog in the third quarter of 2014)
-  * [今月の更新履歴はこちら（ChangeLog of the month）](https://code.google.com/p/adblock-plus-japanese-filter/wiki/FilterChangeLog)
-  * [その他、更新履歴等（Other changelog, etc）](https://code.google.com/p/adblock-plus-japanese-filter/w/list)
+  * [今月の更新履歴はこちら（ChangeLog of the month）](https://github.com/k2jp/abp-japanese-filters/wiki/FilterChangeLog)
+  * [その他、更新履歴等（Other changelog, etc）](https://github.com/k2jp/abp-japanese-filters/wiki)
 
 |**更新日 (Update)**|**内容 (Detail)**|
 |:---------------------|:------------------|
@@ -188,7 +188,7 @@
 |2014-07-05            |アドウェアによる、cdncache1-a.akamaihd.net、adnxs.com、z5x.net、superfish.com、ads.yahoo.com、nav-links.com、xxxbucks.net、tatami-solutions.com に通じる部分的にユニコード化されたサードパーティのスクリプト注入をブロック（Block a third-party partially unicoded script injection by ADware, leading to cdncache1-a.akamaihd.net, adnxs.com, z5x.net, superfish.com, ads.yahoo.com, nav-links.com, xxxbucks.net and tatami-solutions.com）<br />● `|``|`dyx64winab0s2.cloudfront.net`^`|
 |2014-07-04            |サードパーティのアドウェアによるスクリプト注入をブロック（Block third-party script injection by ADware.）<br />● `|``|`engageya.com`^``$`third-party|
 
-  * [今月の更新履歴はこちら（ChangeLog of the month）](https://code.google.com/p/adblock-plus-japanese-filter/wiki/FilterChangeLog)
-  * [その他、更新履歴等（Other changelog, etc）](https://code.google.com/p/adblock-plus-japanese-filter/w/list)
+  * [今月の更新履歴はこちら（ChangeLog of the month）](https://github.com/k2jp/abp-japanese-filters/wiki/FilterChangeLog)
+  * [その他、更新履歴等（Other changelog, etc）](https://github.com/k2jp/abp-japanese-filters/wiki)
 
 ここ（Wiki）にコメントしても最下部までのスクロールが遠すぎて<font color='red'>気付けません</font><br /> -> 代わりに **[Issue](https://code.google.com/p/adblock-plus-japanese-filter/issues/list)** を使ってください

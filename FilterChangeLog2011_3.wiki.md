@@ -1,6 +1,6 @@
 # 2011年第３四半期の更新履歴(ChangeLog in the third quarter of 2011)
-  * [今月の更新履歴はこちら（ChangeLog of the month）](https://code.google.com/p/adblock-plus-japanese-filter/wiki/FilterChangeLog)
-  * [その他、更新履歴等（Other changelog, etc）](https://code.google.com/p/adblock-plus-japanese-filter/w/list)
+  * [今月の更新履歴はこちら（ChangeLog of the month）](https://github.com/k2jp/abp-japanese-filters/wiki/FilterChangeLog)
+  * [その他、更新履歴等（Other changelog, etc）](https://github.com/k2jp/abp-japanese-filters/wiki)
 
 |**更新日 (Update)**|**内容 (Detail)**|
 |:---------------------|:------------------|
@@ -422,7 +422,7 @@
 |2011-07-01            |サードパーティの iframe 広告をブロック（Block third-party iframe ADs.）<br />● `|``|`shinobi.jp/analyze/|
 |2011-07-01            |trackword.net のフィルタをまとめた（Merged trackword.net）<br />● `|``|`**ads.**trackword.net`^` , `|``|`**az.**trackword.net`^` , `|``|`**script.**trackword.net`^`$third-party -> `|``|`trackword.net`^`$third-party|
 
-  * [今月の更新履歴はこちら（ChangeLog of the month）](https://code.google.com/p/adblock-plus-japanese-filter/wiki/FilterChangeLog)
-  * [その他、更新履歴等（Other changelog, etc）](https://code.google.com/p/adblock-plus-japanese-filter/w/list)
+  * [今月の更新履歴はこちら（ChangeLog of the month）](https://github.com/k2jp/abp-japanese-filters/wiki/FilterChangeLog)
+  * [その他、更新履歴等（Other changelog, etc）](https://github.com/k2jp/abp-japanese-filters/wiki)
 
 ここ（Wiki）にコメントしても最下部までのスクロールが遠すぎて<font color='red'>気付けません</font><br /> -> 代わりに **[Issue](https://code.google.com/p/adblock-plus-japanese-filter/issues/list)** を使ってください

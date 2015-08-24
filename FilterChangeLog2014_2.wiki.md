@@ -1,6 +1,6 @@
 # 2014年第２四半期の更新履歴(ChangeLog in the second quarter of 2014)
-  * [今月の更新履歴（ChangeLog of the month）](https://code.google.com/p/adblock-plus-japanese-filter/wiki/FilterChangeLog)
-  * [その他、更新履歴等（Other changelog, etc）](https://code.google.com/p/adblock-plus-japanese-filter/w/list)
+  * [今月の更新履歴（ChangeLog of the month）](https://github.com/k2jp/abp-japanese-filters/wiki/FilterChangeLog)
+  * [その他、更新履歴等（Other changelog, etc）](https://github.com/k2jp/abp-japanese-filters/wiki)
 
 |**更新日 (Update)**|**内容 (Detail)**|
 |:---------------------|:------------------|
@@ -144,7 +144,7 @@
 |2014-04-04            |ポップアップウィンドウのランディングページをブロック（Block popup window landing pages.）<br />● /delivery/?zoneid=`$`popup<br />● /delivery/afr.`$`popup<br />● /delivery/avw.`$`popup<br />● /delivery/ajs.`$`popup<br />● /delivery/fl.`$`popup<br />● /delivery/fp?`$`popup<br />● /delivery/fpi.`$`popup<br />● /delivery/impression?`$`popup<br />● /delivery/lg.`$`popup<br />● /delivery/showid`$`popup<br />● /delivery/spc.`$`popup<br />● /www/delivery/`*``$`popup<br />● `|``|`xlanding.com.ar`^``$`popup|
 |2014-04-03            |要素非表示フィルタで静的な広告リンクを非表示（Hide a static AD link, with the Element-hiding subscription.）<br />● softpedia.com`#``#`a[href`*`=".softpedia.com/dyn-postdownload.php?"]|
 
-  * [今月の更新履歴（ChangeLog of the month）](https://code.google.com/p/adblock-plus-japanese-filter/wiki/FilterChangeLog)
-  * [その他、更新履歴等（Other changelog, etc）](https://code.google.com/p/adblock-plus-japanese-filter/w/list)
+  * [今月の更新履歴（ChangeLog of the month）](https://github.com/k2jp/abp-japanese-filters/wiki/FilterChangeLog)
+  * [その他、更新履歴等（Other changelog, etc）](https://github.com/k2jp/abp-japanese-filters/wiki)
 
 ここ（Wiki）にコメントしても最下部までのスクロールが遠すぎて<font color='red'>気付けません</font><br /> -> 代わりに **[Issue](https://code.google.com/p/adblock-plus-japanese-filter/issues/list)** を使ってください

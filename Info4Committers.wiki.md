@@ -29,7 +29,7 @@
   1. hg commit -m '更新内容'; -> ローカルリポジトリへの更新を確定
   1. hg push; -> みんなに配布するためアップロード
   1. 自分のフィルタが更新できているか確認（CheckSum 更新し忘れると更新に失敗する）
-  1. [Change Log](https://code.google.com/p/adblock-plus-japanese-filter/wiki/FilterChangeLog) を更新（wiki 記法注意）
+  1. [Change Log](https://github.com/k2jp/abp-japanese-filters/wiki/FilterChangeLog) を更新（wiki 記法注意）
   1. Twitter でつぶやく（任意）
 
 

@@ -1,6 +1,6 @@
 # 2012年下期の更新履歴(ChangeLog in the second half of 2012)
-  * [今月の更新履歴（ChangeLog of the month）](https://code.google.com/p/adblock-plus-japanese-filter/wiki/FilterChangeLog)
-  * [その他、更新履歴等（Other changelog, etc）](https://code.google.com/p/adblock-plus-japanese-filter/w/list)
+  * [今月の更新履歴（ChangeLog of the month）](https://github.com/k2jp/abp-japanese-filters/wiki/FilterChangeLog)
+  * [その他、更新履歴等（Other changelog, etc）](https://github.com/k2jp/abp-japanese-filters/wiki)
 
 |**更新日 (Update)**|**内容 (Detail)**|
 |:---------------------|:------------------|
@@ -311,7 +311,7 @@
 |2012-07-01            |CSS セレクタをより厳密に指定（Minor css selector ajustment.）<br />● ~used.realestate.yahoo.co.jp,~justin.tv,~mapion.co.jp,~rocketnews24.com`#``#`.ad:not(.u0b):not(.wIa):not(`#`bL > html > .ad) -> ~used.realestate.yahoo.co.jp,~justin.tv,~mapion.co.jp,~rocketnews24.com`#``#`.ad:not(`#`gbst > html > .u0b):not(.wIa):not(`#`bL > html > .ad)|
 |2012-07-01            |パラノイドフィルタ購読で labs.sucuri.net を参考に隠し iframe をブロック（Block hidden iframes with the Paranoid subscription, quoted from labs.sucuri.net .）<br />● /main.php?page=$third-party|
 
-  * [今月の更新履歴（ChangeLog of the month）](https://code.google.com/p/adblock-plus-japanese-filter/wiki/FilterChangeLog)
-  * [その他、更新履歴等（Other changelog, etc）](https://code.google.com/p/adblock-plus-japanese-filter/w/list)
+  * [今月の更新履歴（ChangeLog of the month）](https://github.com/k2jp/abp-japanese-filters/wiki/FilterChangeLog)
+  * [その他、更新履歴等（Other changelog, etc）](https://github.com/k2jp/abp-japanese-filters/wiki)
 
 ここ（Wiki）にコメントしても最下部までのスクロールが遠すぎて<font color='red'>気付けません</font><br /> -> 代わりに **[Issue](https://code.google.com/p/adblock-plus-japanese-filter/issues/list)** を使ってください

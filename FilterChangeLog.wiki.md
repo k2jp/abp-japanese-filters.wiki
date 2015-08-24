@@ -1,6 +1,6 @@
 # 今月の更新履歴 (ChangeLog of the month)
 
-  * [他の更新履歴等（Other changelog, etc）](https://code.google.com/p/adblock-plus-japanese-filter/w/list)
+  * [他の更新履歴等（Other changelog, etc）](https://github.com/k2jp/abp-japanese-filters/wiki)
 
 |**更新日 (Update)**|**内容 (Detail)**|
 |:---------------------|:------------------|
@@ -31,6 +31,6 @@
 |2015-03-07            |チラつく広告バナー画像をブロック（Block a flickering AD banner image.）<br />● `|``|`nikkeibp.co.jp/images/`*`/itprostore.`$`image|
 |2015-03-04            |海外向け別名ドメイン用フィルタを追加（Added filters to support an alias domain for foreigners.）<br />● `|``|`dmm.com/lp/`$`popup|
 
-  * [他の更新履歴等（Other changelog, etc）](https://code.google.com/p/adblock-plus-japanese-filter/w/list)
+  * [他の更新履歴等（Other changelog, etc）](https://github.com/k2jp/abp-japanese-filters/wiki)
 
 ここ（Wiki）にコメントしても、そのうち更新が溜まって最下部までのスクロールが遠くなるので<font color='red'>気付けなくなります</font><br /> -> 代わりに **[Issue](https://code.google.com/p/adblock-plus-japanese-filter/issues/list)** を使ってください
