@@ -27,6 +27,6 @@
 
 ### 連絡先
   * 「ｋ２ｊａｐａｎ」にジーメール
-  * [Google グループへ投稿](http://groups.google.com/group/adblock-plus-japanese-filter)
+  * ~~[Google グループへ投稿](http://groups.google.com/group/adblock-plus-japanese-filter)~~現在非公開
   * [Twitter 経由](https://twitter.com/ABP_JP)
   * [ブログにコメント](http://d.hatena.ne.jp/k2jp/20081108/1226133004)
