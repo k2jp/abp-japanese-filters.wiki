@@ -10,9 +10,9 @@
 |[Japanese Site Adblock Filter](http://qme.mydns.jp/adblock.html)|１．**ブロックフィルタがメイン**<br />２．例外記法 **$domain=~** の使い手<br />３．**正規表現** も使用|[@qme\_tw](https://twitter.com/qme_tw)|◯       |
 |[adblocking-openfilter-jp](http://code.google.com/p/adblocking-openfilter-jp/)|１．比較的新しいフィルタ購読<br />２．**Element Hidng （非表示要素）** フィルタが充実<br />３．**正規表現** も使用|[@bot\_collector](https://twitter.com/bot_collector)|△       |
 |[Fanboy's Adblock List 日本版](http://www.fanboy.co.nz/adblock/)|１．作者は現在の EasyList や EasyPrivacy のメンテナ<br />２．**[Adblock Plus 公式ページ](http://adblockplus.org/en/subscriptions)でも紹介** されていた<br />３．Adblock Plus 用の他 [Opera 用のフィルタ](http://www.fanboy.co.nz/adblock/opera/) も提供<br />４．Adblock Plus 標準の EasyList より False Positive （不具合）が多い|　        |☓       |
-|[Schuzak's Universal Filter](http://www.schuzak.jp/abp.html)|１．**正規表現** で書かれたフィルタ<br />２．公共・非営利団体のページを\*まとめてホワイトリスト\*指定している<br />３．ドメイン復活したけど、もう\*作者は Adblock Plus を使ってない\*そうだ<br />４．代わりに、オリジナルのアドオン「[Dir Up](http://www.schuzak.jp/dirup.html)」を開発されたようです|　        |☓       |
-|[ayucat's list](http://sourceforge.jp/projects/ayucat-list/)|１．**古くから続いていた\*みたい（知らなかった）**<br />２．**購読リンクがない\*のがつらい**|　        |☓       |
-|[Subscribe SABAITIBA filter](http://d.sabaitiba.com/adblock)|以前からあったが...ちょっと記法が\*古い|　        |☓       |
+|[Schuzak's Universal Filter](http://www.schuzak.jp/abp.html)|１．**正規表現** で書かれたフィルタ<br />２．公共・非営利団体のページを**まとめてホワイトリスト**指定している<br />３．ドメイン復活したけど、もう**作者は Adblock Plus を使ってない**そうだ<br />４．代わりに、オリジナルのアドオン「[Dir Up](http://www.schuzak.jp/dirup.html)」を開発されたようです|　        |☓       |
+|[ayucat's list](http://sourceforge.jp/projects/ayucat-list/)|１．**古くから続いていた**みたい（知らなかった）**<br />２．**購読リンクがない**のがつらい|　        |☓       |
+|[Subscribe SABAITIBA filter](http://d.sabaitiba.com/adblock)|以前からあったが...ちょっと**記法が**古い|　        |☓       |
 
 # スマホ用
 |**名称**|**特徴など**|**Twitter**|**活性**|
