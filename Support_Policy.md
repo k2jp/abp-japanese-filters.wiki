@@ -1,10 +1,14 @@
 # ABP Japanese Filters Support Policy
 
-## Supported country
+## Supported countries
   * Japan
 
 ## Supported languages
   * Japanese
+
+## **NOT** supported web sites
+  * facebook.com &lt;- I don't have its account.
+  * yahoo.com &lt;- I don't have its account. Note that Japanese people use yahoo.co.jp instead.
 
 ## Reports to be ignored
   * **Duplicated** or **repeated**
@@ -16,10 +20,10 @@
 
 ## To avoid problems with ABP Japanese Filters...
   1. UNsubscribe "ABP Japanese Filters"
-  2. Find appropriate subscription on the [Adblock Plus official subscription page](https://adblockplus.org/en/subscriptions)
+  1. Find appropriate subscription on the [Adblock Plus official subscription page](https://adblockplus.org/en/subscriptions)
 
 ### Note
   * Adblock Plus does NOT block **ADwares**. Eliminate them **BEFORE** reporting.
-  * The following tight-coupled/no-pluggable scripts are blocked with optional **Paranoid subscription** to avoid too many FALSE POSITIVE reports.
+  * The following tight-coupled/no-pluggable/incorrectly-customized scripts are blocked with optional **Paranoid subscription** to avoid too many FALSE POSITIVE reports.
     1. Google Analytics: **ga.js**
     1. Omniture SiteCatalyst: **s\_code.js**
