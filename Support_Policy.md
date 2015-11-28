@@ -7,8 +7,8 @@
   * Japanese
 
 ## **NOT** supported web sites
-  * facebook.com &lt;- I don't have its account.
-  * yahoo.com &lt;- I don't have its account. Note that Japanese people use yahoo.co.jp instead.
+  * **facebook.com** &lt;- I don't have its account.
+  * **yahoo.com** &lt;- I don't have its account. Note that Japanese people use yahoo.co.jp instead.
 
 ## Reports to be ignored
   * **Duplicated** or **repeated**
@@ -24,6 +24,6 @@
 
 ### Note
   * Adblock Plus does NOT block **ADwares**. Eliminate them **BEFORE** reporting.
-  * The following tight-coupled/no-pluggable/incorrectly-customized scripts are blocked with optional **Paranoid subscription** to avoid too many FALSE POSITIVE reports.
+  * The following tight-coupled/no-pluggable/incorrectly-customized scripts are blocked with the optional **Paranoid subscription** to avoid too many FALSE POSITIVE reports.
     1. Google Analytics: **ga.js**
     1. Omniture SiteCatalyst: **s\_code.js**
