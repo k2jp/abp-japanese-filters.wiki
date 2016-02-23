@@ -1,14 +1,12 @@
 # ABP Japanese Filters Support Policy
 
-## Supported countries
-  * Japan
-
-## Supported languages
-  * Japanese
+## Supported users
+  * Living in Japan.
+  * Speaking Japanese.
 
 ## **NOT** supported web sites
-  * **facebook.com** &lt;- I don't have its account.
-  * **yahoo.com** &lt;- I don't have its account. Note that Japanese people use yahoo.co.jp instead.
+  * **facebook.com** &lArr;- I don't have its account.
+  * **yahoo.com** &lArr;- I don't have its account. Note that Japanese people use yahoo.co.jp instead.
 
 ## Reports to be ignored
   * **Duplicated** or **repeated**
