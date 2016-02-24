@@ -1,7 +1,7 @@
 # ABP Japanese Filters Support Policy
 
 ## Users to be supported
-  * Live in Japan.
+  * Live in Japan.  
 __or__
   * Speak Japanese.
 
