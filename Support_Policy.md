@@ -1,27 +1,28 @@
 # ABP Japanese Filters Support Policy
 
-## Supported users
-  * Living in Japan.
-  * Speaking Japanese.
+## Users to be supported
+  * Live in Japan.
+__or__
+  * Speak Japanese.
 
-## **NOT** supported web sites
-  * **facebook.com** &lArr; I don't have its account.
-  * **yahoo.com** &lArr; I don't have its account. Note that Japanese people use yahoo.co.jp instead.
+## Web sites __NOT__ to be supported
+  * __facebook.com__ &lArr; I don't have its account.
+  * __yahoo.com__ &lArr; I don't have its account. Note that Japanese people use yahoo.co.jp instead.
 
 ## Reports to be ignored
-  * **Duplicated** or **repeated**
-  * **[Allow some non-intrusive advertising](https://easylist-downloads.adblockplus.org/exceptionrules.txt) option** enabled
-  * Using subscriptions made by **other authors**
-  * Without **descriptive comment**
-  * Without **exact URL** to help reproduce the problem
-  * Without **marked screenshot**
+  * __Duplicated__ or __repeated__
+  * __[Allow some non-intrusive advertising](https://easylist-downloads.adblockplus.org/exceptionrules.txt) option__ enabled
+  * Using subscriptions made by __other authors__
+  * Without __descriptive comment__
+  * Without __exact URL__ to help reproduce the problem
+  * Without __marked screenshot__
 
 ## To avoid problems with ABP Japanese Filters...
   1. UNsubscribe "ABP Japanese Filters"
   1. Find appropriate subscription on the [Adblock Plus official subscription page](https://adblockplus.org/en/subscriptions)
 
 ### Note
-  * Adblock Plus does NOT block **ADwares**. Eliminate them **BEFORE** reporting.
-  * The following tight-coupled/no-pluggable/incorrectly-customized scripts are blocked with the optional **Paranoid subscription** to avoid too many FALSE POSITIVE reports.
-    1. Google Analytics: **ga.js**
-    1. Omniture SiteCatalyst: **s\_code.js**
+  * Adblock Plus does NOT block __ADwares__. Eliminate them __BEFORE__ reporting.
+  * The following tight-coupled/no-pluggable/incorrectly-customized scripts are blocked with the optional __Paranoid subscription__ to avoid too many FALSE POSITIVE reports.
+    1. Google Analytics: __ga.js__
+    1. Omniture SiteCatalyst: __s\_code.js__
