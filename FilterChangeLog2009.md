@@ -1,4 +1,4 @@
-# 2009年の更新履歴(Change Logs in 2009)
+# 2009年の更新履歴(ChangeLog in 2009)
   * [今月の更新履歴はこちら（ChangeLog of the month）](https://github.com/k2jp/abp-japanese-filters/wiki/FilterChangeLog)
   * [その他、更新履歴等（Other changelog, etc）](https://github.com/k2jp/abp-japanese-filters/wiki)
 

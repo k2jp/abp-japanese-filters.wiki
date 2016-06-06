@@ -1,4 +1,4 @@
-# 2015年上期の更新履歴(ChangeLog in the first half of 2015)
+# 2015年の更新履歴(ChangeLog in 2015)
   * [今月の更新履歴（ChangeLog of the month）](https://github.com/k2jp/abp-japanese-filters/wiki/FilterChangeLog)
   * [その他、更新履歴等（Other changelog, etc）](https://github.com/k2jp/abp-japanese-filters/wiki)
 
