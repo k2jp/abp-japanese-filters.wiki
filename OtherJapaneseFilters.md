@@ -37,28 +37,28 @@
 
 # 以下はメンテされてない &darr; &darr;
 
-#### [Fanboy's Adblock List 日本版](http://www.fanboy.co.nz/adblock/)
+##### [Fanboy's Adblock List 日本版](http://www.fanboy.co.nz/adblock/)
   1. __2017-02-19 の更新で「Officially unsupported」__
   1. 作者は現在の EasyList や EasyPrivacy のメンテナ
   1. __[Adblock Plus 公式ページ](http://adblockplus.org/en/subscriptions)でも紹介__ されていた
   1. Adblock Plus 用の他 [Opera 用のフィルタ](http://www.fanboy.co.nz/adblock/opera/) も提供
   1. Adblock Plus 標準の EasyList より False Positive （不具合）が多い
 
-#### [adblocking-openfilter-jp](http://code.google.com/p/adblocking-openfilter-jp/) by [@bot\_collector](https://twitter.com/bot_collector)
+##### [adblocking-openfilter-jp](http://code.google.com/p/adblocking-openfilter-jp/) by [@bot\_collector](https://twitter.com/bot_collector)
   1. __2015-03 活動終了__
   1. 比較的新しいフィルタ購読
   1. __Element Hidng （非表示要素）__ フィルタが充実
   1. __正規表現__ も使用
 
-#### [gmbk'sスマホ用フィルタ](https://gmbksfilters.googlecode.com/hg/abplist_adonly.txt) by [@gmbk00](https://twitter.com/gmbk00)
+##### [gmbk'sスマホ用フィルタ](https://gmbksfilters.googlecode.com/hg/abplist_adonly.txt) by [@gmbk00](https://twitter.com/gmbk00)
   1. __2014-05 を最後に更新がない__
   1. [Adblock Plus for Android改](http://gmbk0.tumblr.com/) の作者さんがメンテしてるスマホ用フィルタ
 
-#### [ayucat's list](http://sourceforge.jp/projects/ayucat-list/)
+##### [ayucat's list](http://sourceforge.jp/projects/ayucat-list/)
   1. __2009-10 を最後に更新がない__
   1. __古くから続いていた__ みたい（知らなかった）
   1. __購読リンクがない__ のがつらい
 
-#### [Subscribe SABAITIBA filter](http://d.sabaitiba.com/adblock)
+##### [Subscribe SABAITIBA filter](http://d.sabaitiba.com/adblock)
   1. __ドメインごと消滅__ したみたい
   1. 以前からあったが...ちょっと __記法が古い__
