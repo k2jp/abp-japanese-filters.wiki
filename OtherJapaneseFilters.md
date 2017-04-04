@@ -18,7 +18,7 @@
   1. ブログパーツの __ブロック基準は厳しい__ 
   1. __誤作動するなら広告やアクセス解析をブロックしない__ という方針
 
-#### [BlogRAM Filter List](http://blogram.net/2010/04/23/adblock/) by [@factorymark](https://twitter.com/factorymark)
+#### [BlogRAM Filter List](http://blogram.net/2010/04/23/adblock/) by [@biz4g](https://twitter.com/biz4g)
   1. 広告配信サーバーを __広範囲__ にカバー
   1. __正規表現__ も使用
   1. ブログパーツ等の __ブロック基準は厳しい__ 
