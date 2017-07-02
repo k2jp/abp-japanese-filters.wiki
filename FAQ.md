@@ -15,7 +15,7 @@
         1. 不具合の原因となっている Adblock Plus を一時的に無効化
         1. Web サイトの利用を諦める
   * ABP Japanese Filters の場合、「不具合が発生するから通常ブロックすべき対象だがブロックしないでくれ」という要求には応じない方針なので悪しからず（業者が邪魔なフィルタを外させるため故意に不具合を発生させていても区別がつかないし、そもそも対応していたらキリがない）
-    * [他の作者さんのフィルタ](https://code.google.com/p/adblock-plus-japanese-filter/wiki/OtherJapaneseFilters) を試してみるとよいかも
+    * [他の作者さんのフィルタ](https://github.com/k2jp/abp-japanese-filters/wiki/OtherJapaneseFilters) を試してみるとよいかも
   * 上記対応程度はユーザーの独力で行えるという前提なので「ABP Japanese Filters は初心者向けではない」としています
     * 「不具合が発生していても修正を保留する場合」においても「修正してほしい」ではなく「お知らせ」や「相談」には対応するつもりです
 
@@ -84,7 +84,7 @@
   * もしこの不具合が気に入らない場合、以下の方法で今後問題が発生しないようにできます
     * 上記該当フィルタを個別に無効にする
     * 「パラノイドフィルタ購読」を削除する
-    * [他の日本用フィルタ](https://code.google.com/p/adblock-plus-japanese-filter/wiki/OtherJapaneseFilters) を使用する
+    * [他の日本用フィルタ](https://github.com/k2jp/abp-japanese-filters/wiki/OtherJapaneseFilters) を使用する
 
 ## Amazon アフィリエイトへの対応
   * オプションの\*パラノイド\*フィルタ購読で対応しています
@@ -145,7 +145,7 @@
   * 当面この問題を回避するための [上記不具合を解決するスタイルシート](http://userstyles.org/styles/24135/gizmodo-lifehacker-remove-header) を書きました。使ってください（要：[Firefox アドオン Stylish](https://addons.mozilla.org/ja/firefox/addon/stylish/) or [Chrome エクステンション Stylish](https://chrome.google.com/webstore/detail/fjnbnpbmkenffdnngjfgmeleoegfcffe)）
 
 ## gigazine.net のロゴが表示されない
-  * ロゴは [更新履歴](https://code.google.com/p/adblock-plus-japanese-filter/wiki/FilterChangeLog2011) 2011-06-20 追加の「gigazine.net###headertop」で消されています。gigazine はこのフィルタが追加された当時、ロゴと広告を混在表示させていました。その為、（空白が残るのも不細工なので）ヘッダーが丸ごと非表示になっています
+  * ロゴは [更新履歴](https://github.com/k2jp/abp-japanese-filters/wiki/FilterChangeLog2011) 2011-06-20 追加の「gigazine.net###headertop」で消されています。gigazine はこのフィルタが追加された当時、ロゴと広告を混在表示させていました。その為、（空白が残るのも不細工なので）ヘッダーが丸ごと非表示になっています
   * ロゴを見たい場合は上記フィルタを無効にして下さい
 
 ## brothersoft
