@@ -8,7 +8,7 @@
 
 ## goal.com でクリックをしても反応しないことがある 2012-05-18
   * サードパーティの gigya.com から配信されるスクリプトがエラーを引き起こしているのが原因です
-  * アクセス解析を含むので、このフィルタを除外することはありません。もしどうしても必要なら個人的に `@``@``|``|`gigya.com`^``$`domain=goal.com を追加してみてください
+  * アクセス解析を含むので、このフィルタを除外することはありません。もしどうしても必要なら個人的に @@||gigya.com^$domain=goal.com を追加してみてください
 
 ## majorgeeks.com からダウンロード出来ない 2012-05-15
   1. ダウンロードリンクをクリックすると、ダウンロード URL を &PATH= に埋め込んだ形でサードパーティのアフィリエイトドメイン（avangate.com/affiliate.php?...）に飛ばされることがある（Click here if it does not も同様）
@@ -22,7 +22,7 @@
 
 ## iodata.jp のダウンロードページが表示されない 2012-02-20
   * 具体的な URL は http://www.iodata.jp/dl/index.html で、ドライバや説明書のダウンロードができるはずのページです
-  * メインコンテンツ全体を `<`div id="ct-area" class="promobox"`>` で囲っているので、非表示要素フィルタ `#``#``*`[class`*`="promo"]:not(body):not(input):not(.node-promoted) にマッチして消えています
+  * メインコンテンツ全体を &lt;div id="ct-area" class="promobox"&gt; で囲っているので ##[class*="promo"] のような要素非表示フィルタにマッチして消えています
   * クラス名の設定がおかしいのが原因なので、ABP Japanese Filters 側で対処すべき問題ではありません
   * （機会損失を防ぐことにもなるので）「iodata.jp に教えて修正をお願いする」とよいでしょう
 
@@ -31,8 +31,8 @@
   * 原因は http://www.google.com/js/gweb/analytics/autotrack.js （トラッキング用スクリプト）のブロック
     * エラーコンソールでスクリプトエラーを確認できます
   * Google 側で対処できる問題ですが（期待できないので）該当フィルタをパラノイドフィルタ購読に移動
-    * /analytics/`*`
-    * `@``@`/analytics/`*``$`domain=dear.my.salesforce.com
+    * /analytics/*
+    * @@/analytics/*$domain=dear.my.salesforce.com
 
 ## NAVER Nドライブのログイン時に「ローディング中」と表示したまま停止 2012-01-23
   * [アクセス解析スクリプト](http://ndrive.naver.jp/js/lcslog.js) のブロックが直接の原因。しかし、同スクリプトはライブドア系サイトでも幅広く使われており、ブロックしても不具合は発生していない
@@ -69,8 +69,8 @@
   * 「広告はブロック・広告に関する記事はスルーさせて…」という要望は理解できますが、現在のところコンテンツの「意味」に応じたフィルタ有効／無効の自動切り替えはできません
   * タグ名に応じて自動でクラス名等が自動設定される仕組みの場合、不具合の発生を防ぐことはできません
   * 個人的にできる不具合を避ける方法は２つあります。どちらを選ぶかはあなた次第です
-    1. 非表示要素フィルタをこのドメインのみで無効にするには「`@``@``|``|`venturebeat.com`^`$elemhide」を追加
-    1. 不具合の原因になっているフィルタ「`~`foreignaffairs.com##`*`[class`*`="-ad-"]:not(body):not(input):not([class`*`="st-ad-"])」と「`~`itoyokado.co.jp##`*`[class$="`_`ad"]:not(body):not(input)」を無効にする
+    1. 非表示要素フィルタをこのドメインのみで無効にするには「@@||venturebeat.com^$elemhide」を追加
+    1. 不具合の原因になっているフィルタ「~foreignaffairs.com##[class*="-ad-"]」と「~itoyokado.co.jp##[class$="_ad"]」を無効にする
 
 ## xbox-news.com の表示が崩れる 2011-09-23
   * 2011-08-29 に調査した **psmk2.net と同じパターン** （広告スクリプトをブロックすると意図的にレイアウトが崩れる仕掛け）
@@ -78,11 +78,11 @@
   * JavaScript 有効だと common.css が読み込まれない為、レイアウトが崩れる。違いの原因は noscript で囲まれた common.css 指定
     * http://www.xbox-news.com/data/js/adbg.js をブロックすると、スクリプト http://gyoen.minpos.com/delivery/ajs.php?zoneid=79&cb=乱数&loc=http%3A//www.xbox-news.com/ へのリクエストが生成できず、その中で指定している common.css が読み込まれない為、レイアウトが崩れる
 
-## http://www.msi.com/index.php のメニューが反応しない 2011-09-21
+## www.msi.com/index.php のメニューが反応しない 2011-09-21
   * 以下の要素非表示フィルタ有効時に発生
     * ###AD
-    * ##`*`[class`*`="-AD-"]:not(body):not(input)
-    * ##`*`[class`^`="AD-"]:not(body):not(input)
+    * ##[class*="-AD-"]
+    * ##[class^="AD-"]
     * これらの非表示フィルタはきちんと広告を非表示にしている（目標を外したりはしていない）
   * エラーコンソールに以下を吐き出す
     * エラー: jCarousel: No width/height set for items. This will cause an infinite loop. Aborting...
@@ -91,11 +91,11 @@
     * 備考：jCarousel は画像表示などでスライドイン・アウト等の効果を付与する jQuery プラグイン
   * Element-Hiding フィルタで非表示にしたのにその要素の幅／高さを取得しようとしてエラー
   * 以下のように、ホワイトリストで要素非表示フィルタを無効にしてみても、個別フィルタにドメイン例外を追加しても、アイコン右クリックで「このぺージのみで無効」しても、同じエラーが発生し改善なし
-    * @@`|``|`msi.com`^`$elemhide
+    * @@||msi.com^$elemhide
     * ~msi.com###AD
-    * ~msi.com##`*`[class`*`="-AD-"]:not(body):not(input)
-    * ~msi.com##`*`[class`^`="AD-"]:not(body):not(input)
-    * @@`|``|`msi.com`^`$document
+    * ~msi.com##[class*="-AD-"]
+    * ~msi.com##[class^="AD-"]
+    * @@||msi.com^$document
   * [Adblock Plus フォーラム](https://adblockplus.org/forum/viewtopic.php?f=1&t=7013) の最後のほうで Wladimir Palant（Adblock Plus 作者）が最後の方に登場してこの問題にコメントしています（[情報提供 by @dullneko](https://twitter.com/#!/dullneko/status/116424303733510144) thanx!）
   * **結論**
     * 現時点では当該フィルタの「削除」以外に対応策はないが、それは無理
@@ -110,7 +110,7 @@
   * 広告ネットワークを通してロゴ配信した結果、この不具合は発生しているので sanspo.com 設計上の問題と考えられる
   * sanspo.com は他にも durasite.net を使っているので、ドメイン例外指定は無理
   * ホワイトリスト指定で「抜け穴」をつくるトリックは可能だが、根本的な原因は設計にあるのでフィルタ側での対応は見送った（sanspo.com に問い合わせるとよい）
-  * ホワイトリスト例： @@`|``|`sankei2ad.durasite.net`^``*`?site=102&keyword=ss.top.logo&
+  * ホワイトリスト例： @@||sankei2ad.durasite.net^*?site=102&keyword=ss.top.logo&
 
 ## bangluck.co.jp のブログパーツを使っているページの表示が崩れる 2011-08-31
   * スクリプト counter.php と end.js はペアになっており、同時使用しないとタグの開閉の一貫性が失われる
