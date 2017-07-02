@@ -7,7 +7,7 @@ __or__
 
 ## Web sites __NOT__ to be supported
   * __facebook.com__ &lArr; I don't have its account.
-  * __yahoo.com__ &lArr; I don't have its account. Note that Japanese people use yahoo.co.jp instead.
+  * __yahoo.com__ &lArr; I don't have its account. (Note: Japanese people use yahoo.co.jp instead of yahoo.com)
 
 ## Reports to be ignored
   * __Duplicated__ or __repeated__
@@ -19,7 +19,9 @@ __or__
 
 ## To avoid problems with ABP Japanese Filters...
   1. UNsubscribe "ABP Japanese Filters"
-  1. Find appropriate subscription on the [Adblock Plus official subscription page](https://adblockplus.org/en/subscriptions)
+  1. Find appropriate subscription
+    * [Adblock Plus official subscription page](https://adblockplus.org/en/subscriptions)
+    * [filterlists.com](https://filterlists.com/)
 
 ### Note
   * Adblock Plus does NOT block __ADwares__. Eliminate them __BEFORE__ reporting.
