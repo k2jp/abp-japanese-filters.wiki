@@ -25,6 +25,6 @@ __or__
 
 ### Note
   * Adblock Plus does NOT block __ADwares__. Eliminate them __BEFORE__ reporting.
-  * The following tight-coupled/no-pluggable/incorrectly-customized scripts are blocked with the optional __Paranoid subscription__ to avoid too many FALSE POSITIVE reports.
+  * The following scripts are blocked with the optional __Paranoid subscription__ because tight-coupled/no-pluggable/incorrectly-customized use with these scripts causes too many FALSE POSITIVEs.
     1. Google Analytics: __ga.js__
     1. Omniture SiteCatalyst: __s\_code.js__
