@@ -18,6 +18,13 @@
   1. ブログパーツの __ブロック基準は厳しい__ 
   1. __誤作動するなら広告やアクセス解析をブロックしない__ という方針
 
+#### [もちフィルタ等](http://pokapoka.html.xdomain.jp/) by [@mochi_adfilter](https://twitter.com/mochi_adfilter)
+  1. 既存の EasyList と &uarr; 豆腐フィルタ &uarr; からフィルタを厳選
+  1. フィルタの少なさが売り
+  1. ブロック対象別にオプションの追加フィルタがある
+  1. [GitHub](https://github.com/eEIi0A5L/adblock_filter) で管理している
+  1. [備考] 既存フィルタから派生してることをファイルヘッダにも明示したほうが良いかも
+
 #### [BlogRAM Filter List](http://blogram.net/2010/04/23/adblock/) by [@biz4g](https://twitter.com/biz4g)
   1. 広告配信サーバーを __広範囲__ にカバー
   1. __正規表現__ も使用
