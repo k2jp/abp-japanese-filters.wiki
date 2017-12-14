@@ -1,6 +1,6 @@
 # FAQ（よく聞かれる質問）
 
-## 利用にあたっての前提条件
+## 利用の前提条件
   * ABP Japanese Filters はフィルタを __公開__ し __共有__ しているだけで __有償のサービスを提供しているわけではありません__
   * 建設的なものを除き __サポートはコスト__ なので __有償サービスのような過大な期待はしないでください__
   * 利用にあたっては __自己解決できる程度の技術力__ が前提となります
@@ -138,12 +138,12 @@
     * http://www.siteadvisor.com/sites/tok2.com/msgpage
 
 ## lifehacker.jp の表示が崩れる
-  * lifehacker.jp はコメント部直前の __広告ブロックでスタイル解除指定__ clear:both; しています。このブロックが Adblock Plus + ABP Japanese Filter で非表示になると clear:both; されず（つまり float:right; のまま）、結果としてレイアウトが崩れる（「コメントする」が上部に出現）ようです
-  * この問題については「lifehacker.jp で clear:both; する位置に配慮が足りないのでは？」という立場なので、苦情は直接 lifehacker.jp までお願いします
+  * lifehacker.jp はコメント部直前の __広告を含むブロックでスタイル解除指定__ clear:both; しています。このブロックが Adblock Plus + ABP Japanese Filter で非表示になると clear:both; されず（つまり float:right; のまま）、結果としてレイアウトが崩れる（「コメントする」が上部に出現）ようです
+  * この問題については「lifehacker.jp で __clear:both; する位置に配慮が足りない__ のでは？」という立場なので、苦情は直接 lifehacker.jp までお願いします
   * 当面この問題を回避するための [上記不具合を解決するスタイルシート](http://userstyles.org/styles/24135/gizmodo-lifehacker-remove-header) を書きました。使ってください（要：[Firefox アドオン Stylish](https://addons.mozilla.org/ja/firefox/addon/stylish/) or [Chrome エクステンション Stylish](https://chrome.google.com/webstore/detail/fjnbnpbmkenffdnngjfgmeleoegfcffe)）
 
 ## gigazine.net のロゴが表示されない
-  * ロゴは [更新履歴](https://github.com/k2jp/abp-japanese-filters/wiki/FilterChangeLog2011) 2011-06-20 追加の `gigazine.net###headertop` で消されています。gigazine はこのフィルタが追加された当時、ロゴと広告を混在表示させていました。その為、（空白が残るのも不細工なので）ヘッダーが丸ごと非表示になっています
+  * ロゴは [更新履歴](https://github.com/k2jp/abp-japanese-filters/wiki/FilterChangeLog2011) 2011-06-20 追加の `gigazine.net###headertop` で消されています。gigazine はこのフィルタが追加された当時、 __ロゴと広告を混在表示__ させていました。その為、（空白が残るのも不細工なので）ヘッダーが丸ごと非表示になっています
   * ロゴを見たい場合は上記フィルタを無効にして下さい
 
 ## brothersoft
