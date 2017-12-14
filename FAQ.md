@@ -33,7 +33,7 @@
   * http://facebook.adblockplus.me/ を参考にしてください
 
 ## Yahoo! ニュース で「レコメンドニュース」が表示されない 2014-02
-  * Yahoo! 側の実装ミス（JavaScript のエラーハンドリング漏れ）と考えられるので、以下のエラーとともに Yahoo! に報告して直してもらってください
+  * Yahoo! 側の実装ミスと考えられるので、以下のエラーとともに Yahoo! に報告して直してもらってください
     * ReferenceError: YjaxcStream is not defined @ http://i.yimg.jp/images/jpnews/js/top/pc/top_pc-1.1.0.min.js:1
   * レコメンデーションはユーザーのプロファイリングデータを基にするわけで、広告／トラッキングをブロックしていながらレコメンデーションは見たいという主張は一貫性を欠いている
 
@@ -64,7 +64,7 @@
   * ブロックされた __ブログパーツがどうしても必要__ な場合、自分で __ホワイトリスト（@@から始まるURL）に追加__ することを検討してください（公開されるフィルタは、より多くのニーズに合わせる必要がある点をご理解願います）
 
 ## カウンターが表示されないのはなぜ？
-  * カウンターで __JavaScript を使っている__　のは　__ブロック対象__　。画像だけでカウンター機能を実現可能だからです。JavaScript を意図的に使っているのは、__カウンター機能に偽装した広告・アクセス解析・行動追跡__ です
+  * カウンターで __JavaScript を使っている__場合は__ブロック対象__。画像だけでカウンター機能を実現可能だからです。JavaScript を意図的に使っているのは、__カウンター機能に偽装した広告・アクセス解析・行動追跡__ です
 
 ## コメントアウトしたルールを残してあるのはなぜ？
   * 誤作動しているルールを削除するのは簡単ですが、どのルールがどんな誤作動をしていたか全部憶えておくのは難しい。__削除理由を忘れてしまうと再度追加して削除するという不毛な作業を繰り返す__ ことになってしまいます。この作業ミスを減らす為、削除するより __誤作動を起こしていたドメインを例外に追加してからコメントアウト__ しています
@@ -100,7 +100,7 @@
 
 ## Flash ゲーム（ビンゴ、ポイントをゲット）が動作しないのはなぜ？ 2011-11-04
   * 射幸心を煽る Web サイトは、オンラインギャンブルの一種としてブロック対象にしています。広告で○○ゲットも同様です
-  * 例えば、広告ドメイン ad-link.jp のブロックが原因の場合で、どうしてもゲームがしたい -> フィルタ「||ad-link.jp^$third-party」と必要に応じて「/promotion_」を無効にする（自己責任）
+  * 例えば、広告ドメイン ad-link.jp のブロックが原因の場合で、どうしてもゲームがしたい場合は `||ad-link.jp^$third-party` と必要に応じて `/promotion_` を無効にする（自己責任）
     * ちなみに、ad-link.jp は広告会社 www.phalanx.co.jp の別名ドメインで、更に別ドメイン www.point-ad-game.com で同類の Flash ゲームサイトも運営しています_
 
 ## linksynergy.com のリンクはなぜ非表示なのか 2011-12-01
@@ -109,7 +109,7 @@
 ## imageporter.com をブロックしているのはなぜ？ 2011-11-02
   * imageporter.com のビジネスモデルは、ユーザーがアップロードした画像の View 数に応じてユーザーに金銭を支払うというものです（信憑性は未確認）
   * CDN のようにサードパーティのバナー広告配信元として利用されていたことがあった為にブロックしている
-  * どうしても見たいなら ABP Japanese Filter を一時的に無効にするか、 `@``@``|``|`imageporter.com/i/ を追加してピンポイントで穴を開けるといいかも（未検証）
+  * どうしても見たいなら ABP Japanese Filter を一時的に無効にするか、 `@@||imageporter.com/i/` を追加してピンポイントで穴を開けるといいかも（未検証）
   * picleet.com や imagedunk.com と同一 IP を使用しているので、運営母体は同一かも
 
 ## pandora.tv に対応していないのはなぜ？ 2011-10-24
@@ -123,14 +123,14 @@
 
 ## http://www.morningstar.co.jp/stock/ メニュー下の文字リンクが下にズレて文字が重なっている 2011-09-12
   * JavaScript 有効時に再現
-  * id="ms\_pnavi2" 等の要素に設定されている http://www.morningstar.co.jp/common/css/templates_g.css 内で定義されたスタイル指定 .topsubnavihid {position: absolute; top: 242px;} この位置を絶対値指定したことがレイアウト崩れの直接的な原因
+  * id="ms\_pnavi2" 等の要素に設定されている http://www.morningstar.co.jp/common/css/templates_g.css 内で定義されたスタイル指定 `.topsubnavihid {position: absolute; top: 242px;}` この位置を絶対値指定したことがレイアウト崩れの直接的な原因
   * ヘッダー部分の広告ブロックで空いた空白スペース分上方にズレたことが誘引
   * 広告ブロックとしては正常動作
-  * 固定レイアウトによる弊害は Stylish で修正すべし。例： @-moz-document domain("morningstar.co.jp") { .topsubnavihid {position:relative !important; top: -20px !important;} #ms\_pnavi{height: 10px !important;} }
+  * 固定レイアウトによる弊害は Stylish で修正すべし。例： `@-moz-document domain("morningstar.co.jp") { .topsubnavihid {position:relative !important; top: -20px !important;} #ms\_pnavi{height: 10px !important;} }`
 
 ## tok2.com のブログタイトル文字が他の部分と重なって表示（されるページがある） 2011-09-09
-  * ヘッダー広告部分 div id="ad-header" がフィルタ ##`*`[id`^`="ad-"]:not(body):not(input) で非表示になった結果、レイアウトが崩れている（非表示にした対象は広告で間違いない）
-  * tok2.com の他のページを見てみると...レイアウト崩れないページがある -> tok2.com で常に再現する問題ではない
+  * ヘッダー広告部分 `<div id="ad-header"` がフィルタ `##*[id^="ad-"]:not(body):not(input)` で非表示になった結果、レイアウトが崩れている（非表示にした対象は広告で間違いない）
+  * tok2.com の他のページを見てみると...レイアウト崩れないページがあるので tok2.com で常に再現する問題ではない
   * HTML が Adblock Plus + ABP Japanese Filter に向いてない。つまりレイアウトが（偶然？）崩れるようになっている
   * 意図的であるかどうかは別にして「レイアウトが崩れるから広告表示しろ」って考え（コンテンツを人質にとった広告表示強要）には賛同しかねる。サイトオーナーに現状を報告したほうが良いと考えます
   * もしレイアウト崩れが気になるなら、該当フィルタを無効にすればいいです（但し広告出ますが...）
@@ -145,27 +145,27 @@
   * 当面この問題を回避するための [上記不具合を解決するスタイルシート](http://userstyles.org/styles/24135/gizmodo-lifehacker-remove-header) を書きました。使ってください（要：[Firefox アドオン Stylish](https://addons.mozilla.org/ja/firefox/addon/stylish/) or [Chrome エクステンション Stylish](https://chrome.google.com/webstore/detail/fjnbnpbmkenffdnngjfgmeleoegfcffe)）
 
 ## gigazine.net のロゴが表示されない
-  * ロゴは [更新履歴](https://github.com/k2jp/abp-japanese-filters/wiki/FilterChangeLog2011) 2011-06-20 追加の「gigazine.net###headertop」で消されています。gigazine はこのフィルタが追加された当時、ロゴと広告を混在表示させていました。その為、（空白が残るのも不細工なので）ヘッダーが丸ごと非表示になっています
+  * ロゴは [更新履歴](https://github.com/k2jp/abp-japanese-filters/wiki/FilterChangeLog2011) 2011-06-20 追加の `gigazine.net###headertop` で消されています。gigazine はこのフィルタが追加された当時、ロゴと広告を混在表示させていました。その為、（空白が残るのも不細工なので）ヘッダーが丸ごと非表示になっています
   * ロゴを見たい場合は上記フィルタを無効にして下さい
 
 ## brothersoft
-> brothersoft は以前から SEO がうまく、検索上位に表示されます。ところがその評判があまりに悪い。Web of Trust だと
+  * brothersoft は以前から SEO がうまく、検索上位に表示されます。ところがその評判があまりに悪い。Web of Trust だと
     * http://www.mywot.com/en/scorecard/brothersoft.com
     * http://www.mywot.com/en/scorecard/brothersoft.jp
-> マカフィーの SiteAdvisor だと
+  * マカフィーの SiteAdvisor だと
     * http://www.siteadvisor.com/sites/brothersoft.com
     * http://www.siteadvisor.com/sites/brothersoft.com/msgpage
-> Norton の Safe Web だと
+  * Norton の Safe Web だと
     * http://safeweb.norton.com/report/show?url=brothersoft.com
-> Google セーフブラウジングだと
+  * Google セーフブラウジングだと
     * http://google.com/safebrowsing/diagnostic?site=brothersoft.com
-> URLVoid.com だと
+  * URLVoid.com だと
     * http://www.urlvoid.com/scan/brothersoft.com
-> 日本語で検索しても評判はいまいちなはずです
+  * 日本語で検索しても評判はいまいちなはずです
     * [著作権侵害サイトBrotherSoft.comと本気で戦ってみた | YATA BLOG](http://etwas.wolfish.org/blog/2009/07/05/2009070501/)
-> brothersoft は乱暴にたとえるなら「窓の杜」のようなファイル配布型サイトです。ところが以前マルウェアが紛れて配布されていたことがありました。こうした配布系サイトは作者がソフトを直接公開しているわけではないので信用第一ですが、その信頼が失われているので評価が低いのです
-> 最初に書きましたが、信用度は低いけど SEO がうまいので Google 検索結果には上位に来ます。ベテランは「悪評」を知っているので避けますが初心者はそうはいきません
-> 以上により、brothersoft ドメインへのリンクは非表示にする Adblock Plus のフィルタ設定になっています
+  * brothersoft は乱暴にたとえるなら「窓の杜」のようなファイル配布型サイトです。ところが以前マルウェアが紛れて配布されていたことがありました。こうした配布系サイトは作者がソフトを直接公開しているわけではないので信用第一ですが、その信頼が失われているので評価が低いのです
+  * 最初に書きましたが、信用度は低いけど SEO がうまいので Google 検索結果には上位に来ます。ベテランは「悪評」を知っているので避けますが初心者はそうはいきません
+  * 以上により、brothersoft ドメインへのリンクは非表示にする Adblock Plus のフィルタ設定になっています
 
 ## softonic
   * brothersoft と同様の理由で非表示
