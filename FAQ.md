@@ -15,11 +15,11 @@
         1. Web サイトの利用を**諦める**
   * **上記の対応程度はユーザーの独力で行えるという前提**なので ABP Japanese Filters は**初心者向けではない**としています(名称に 「**experienced users のみを対象**」と明記してある)
     * 「修正を保留中」の場合においても「修正してほしい」ではなく「お知らせ」や「相談」には対応するつもりです
-  * 繰り返しますが EasyList ファミリーの運営方針とは異なり ABP Japanese Filters の場合は**「通常ブロックすべき対象だがそうすると不具合が発生するので、ここは目をつぶってブロックしないでくれ」という要求には応じない**方針なので悪しからず（業者が邪魔なフィルタを外させるため故意に不具合を発生させ、第三者を装って報告してきても区別がつかない。そんなことしてたらブロック**しない**対象をメンテするのに時間とられるでしょ）
-    * [他の作者さんのフィルタ](https://github.com/k2jp/abp-japanese-filters/wiki/OtherJapaneseFilters) を試してみるとよいかも
+  * 繰り返しますが EasyList ファミリーの運営方針とは異なり ABP Japanese Filters の場合は **「通常ブロックすべき対象だがそうすると不具合が発生するので、ここは目をつぶってブロックしないでくれ」という要求には応じない**方針なので悪しからず（業者が邪魔なフィルタを外させるため故意に不具合を発生させ、第三者を装って報告してきても区別がつかない。そんなことしてたらブロック**しない**対象をメンテするのに時間とられるでしょ）
+    * そんなときは[他の作者さんのフィルタ](https://github.com/k2jp/abp-japanese-filters/wiki/OtherJapaneseFilters)を試してみるとよいかも
 
 ## nyaa.se 2016-04
-  * 何が起こっているか理解したい場合は 2016-04-19 の [コミット履歴](https://github.com/k2jp/abp-japanese-filters/commits/) を確認してみてください
+  * 何が起こっているか理解したい場合は 2016-04-19 の [コミット履歴](https://github.com/k2jp/abp-japanese-filters/commits/)を確認してみてください
   * ざっくりとした経緯は
     1. 2016-03   : バナー広告画像のファイル名変更で既存のフィルターを回避し広告ブロックされないようにする断続的な試み。[対応するコミット履歴１ 2016-03-22](https://github.com/k2jp/abp-japanese-filters/commit/f42f27e293aea2a0baa7cd71c1ce0d0f4598d059)、[対抗するコミット履歴２ 2016-03-31](https://github.com/k2jp/abp-japanese-filters/commit/9e73b1a83fab52fee3738642e20fa4160b481797)
     1. 2016-04-12: 回避間隔が以前より短くなってくる。[対応するコミット履歴３ 2016-04-12](https://github.com/k2jp/abp-japanese-filters/commit/33674e51736be3c1d55fb825776cabab59bdeded)、[対応するコミット履歴４ 2016-04-15](https://github.com/k2jp/abp-japanese-filters/commit/b69ffc58fc21a25313e6d8d332516e99c873690d)
@@ -69,7 +69,7 @@
   * 誤作動しているルールを削除するのは簡単ですが、どのルールがどんな誤作動をしていたか全部憶えておくのは難しい。**削除理由を忘れてしまうと再度追加して削除するという不毛な作業を繰り返す**ことになってしまいます。この作業ミスを減らす為に**削除するよりコメントアウト**しています
 
 ## 他のフィルタ購読と内容が重複？
-  * [Adblock Plus 作者の「FAQ」](http://adblockplus.org/en/faq_internal#filters) で説明されている通り、**適用フィルタ**の処理時間はフィルタ数が多いか少ないかの影響をあまり受けないので重複を気にし過ぎる必要はありません
+  * [Adblock Plus 作者の「FAQ」](http://adblockplus.org/en/faq_internal#filters)で説明されている通り、**適用フィルタ**の処理時間はフィルタ数が多いか少ないかの影響をあまり受けないので重複を気にし過ぎる必要はありません
   * **最適化されてないフィルタ**や**非表示要素（Element Higing）フィルタ**は増えるとパフォーマンス上の悪影響があるので、これらは**なるべく避ける方針**です
 
 ## 「パラノイドフィルタ購読」で誤作動が多いのはなぜ？
@@ -83,7 +83,7 @@
   * この不具合が気に入らない場合、以下の方法で今後問題が発生しないようにできます
     * 上記該当フィルタを個別に無効にする
     * 「パラノイドフィルタ購読」を削除する
-    * [他の日本用フィルタ](https://github.com/k2jp/abp-japanese-filters/wiki/OtherJapaneseFilters) を使用する
+    * [他の日本用フィルタ](https://github.com/k2jp/abp-japanese-filters/wiki/OtherJapaneseFilters)を使用する
 
 ## Amazon アフィリエイトへの対応
   * オプションの**パラノイド**フィルタ購読で対応しています
@@ -130,7 +130,7 @@
   * ヘッダー広告部分 `<div id="ad-header"` がフィルタ `##*[id^="ad-"]:not(body):not(input)` で非表示になった結果、レイアウトが崩れている（非表示にしたのは広告で間違いない）
   * tok2.com の他のページを見てみると...レイアウト崩れないページがあるので tok2.com で常に再現する問題ではない
   * HTML が Adblock Plus + ABP Japanese Filter に向いてない。つまりレイアウトが（偶然？）崩れるようになっている
-  * 意図的であるかどうかは別にして**「レイアウトが崩れるから広告表示しろ」って考え（コンテンツを人質にとった広告表示強要）には賛同しかねる**。サイトオーナーに現状を報告したほうが良いと考えます
+  * 意図的であるかどうかは別にして **「レイアウトが崩れるから広告表示しろ」って考え（コンテンツを人質にとった広告表示強要）には賛同しかねる**。サイトオーナーに現状を報告したほうが良いと考えます
   * もしレイアウト崩れが気になるなら、該当フィルタを無効にすればいいです（但し広告出ますが...）
   * ※以上においてはセキュリティ上のリスクを避けるため、JavaScript 無効で検証しました。理由は下記リンク先参照
     * http://google.com/safebrowsing/diagnostic?site=tok2.com
@@ -140,7 +140,7 @@
 ## lifehacker.jp の表示が崩れる
   * lifehacker.jp はコメント部直前の**広告を含むブロックでスタイル解除指定**clear:both; しています。このブロックが Adblock Plus + ABP Japanese Filter で非表示になると clear:both; されず（つまり float:right; のまま）、結果としてレイアウトが崩れる（「コメントする」が上部に出現）ようです
   * この問題については「lifehacker.jp で**clear:both; する位置に配慮が足りない**のでは？」という立場なので、苦情は直接 lifehacker.jp までお願いします
-  * 当面この問題を回避するための [上記不具合を解決するスタイルシート](http://userstyles.org/styles/24135/gizmodo-lifehacker-remove-header) を書きました。使ってください（要：[Firefox アドオン Stylish](https://addons.mozilla.org/ja/firefox/addon/stylish/) or [Chrome エクステンション Stylish](https://chrome.google.com/webstore/detail/fjnbnpbmkenffdnngjfgmeleoegfcffe)）
+  * 当面この問題を回避するための [上記不具合を解決するスタイルシート](http://userstyles.org/styles/24135/gizmodo-lifehacker-remove-header)を書きました。使ってください（要：[Firefox アドオン Stylish](https://addons.mozilla.org/ja/firefox/addon/stylish/) or [Chrome エクステンション Stylish](https://chrome.google.com/webstore/detail/fjnbnpbmkenffdnngjfgmeleoegfcffe)）
 
 ## gigazine.net のロゴが表示されない
   * ロゴは [更新履歴](https://github.com/k2jp/abp-japanese-filters/wiki/FilterChangeLog2011) 2011-06-20 追加の `gigazine.net###headertop` で消されています。gigazine はこのフィルタが追加された当時、**ロゴと広告を混在表示**させていました。その為、（空白が残るのも不細工なので）ヘッダーが丸ごと非表示になっています
