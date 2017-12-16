@@ -16,7 +16,7 @@
   * **上記の対応程度はユーザーの独力で行えるという前提**なので ABP Japanese Filters は**初心者向けではない**としています(名称に 「**experienced users のみを対象**」と明記してある)
     * 「修正を保留中」の場合においても「修正してほしい」ではなく「お知らせ」や「相談」には対応するつもりです
   * 繰り返しますが EasyList ファミリーの運営方針とは異なり ABP Japanese Filters の場合は **「通常ブロックすべき対象だがそうすると不具合が発生するので、ここは目をつぶってブロックしないでくれ」という要求には応じない**方針なので悪しからず（業者が邪魔なフィルタを外させるため故意に不具合を発生させ、第三者を装って報告してきても区別がつかない。そんなことしてたらブロック**しない**対象をメンテするのに時間とられるでしょ）
-    * そんなときは[他の作者さんのフィルタ](https://github.com/k2jp/abp-japanese-filters/wiki/OtherJapaneseFilters)を試してみるとよいかも
+    * 不満が解消しない場合は[他の作者さんのフィルタ](https://github.com/k2jp/abp-japanese-filters/wiki/OtherJapaneseFilters)を試してみるとよいかも
 
 ## nyaa.se 2016-04
   * 何が起こっているか理解したい場合は 2016-04-19 の [コミット履歴](https://github.com/k2jp/abp-japanese-filters/commits/)を確認してみてください
