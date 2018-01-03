@@ -6,7 +6,7 @@
 
 ## スマホ用
 
-#### [280blocker](https://70i.net/) by [@280blocker](https://twitter.com/280blocker)
+#### [280blocker](https://280blocker.net/) by [@280blocker](https://twitter.com/280blocker)
   * よくメンテされてます
 
 
