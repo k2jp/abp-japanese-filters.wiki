@@ -12,25 +12,17 @@
 
 ## PC用
 
+#### [もちフィルタ等](http://pokapoka.html.xdomain.jp/) by [@mochi_adfilter](https://twitter.com/mochi_adfilter)
+  1. 既存の **EasyList** と **豆腐フィルタ** からフィルタを厳選するとこから始まり、急速に改良を続けている
+  1. ファイルが用途に応じて分割されているので、フィルタを最小化したい人に向いている
+  1. [GitHub](https://github.com/eEIi0A5L/adblock_filter) で管理している
+  1. (既存フィルタから派生してることをファイルヘッダに明示したほうが良いかも)
+
 #### [豆腐フィルタ](http://tofukko.r.ribbon.to/abp.html) by [@tofukko](https://twitter.com/tofukko)
   1. 動作確認がしっかりしているので **誤作動しにくい**
   1. **２ちゃんねる系コピペブログ** のフィルタが特に充実
   1. ブログパーツの **ブロック基準は厳しい** 
   1. **誤作動するなら広告やアクセス解析をブロックしない** という方針
-
-#### [もちフィルタ等](http://pokapoka.html.xdomain.jp/) by [@mochi_adfilter](https://twitter.com/mochi_adfilter)
-  1. 既存の EasyList と &uarr; 豆腐フィルタ &uarr; からフィルタを厳選
-  1. フィルタの少なさが売り
-  1. ブロック対象別にオプションの追加フィルタがある
-  1. [GitHub](https://github.com/eEIi0A5L/adblock_filter) で管理している
-  1. [備考] 既存フィルタから派生してることをファイルヘッダにも明示したほうが良いかも
-
-#### [BlogRAM Filter List](http://blogram.net/2010/04/23/adblock/) by [@biz4g](https://twitter.com/biz4g)
-  1. 広告配信サーバーを **広範囲** にカバー
-  1. **正規表現** も使用
-  1. ブログパーツ等の **ブロック基準は厳しい** 
-  1. フィルタは用途別 **４分割** されている
-  1. （備考）携帯電話／スマホに詳しい
 
 #### [Japanese Site Adblock Filter](http://qme.mydns.jp/adblock.html) by [@qme\_tw](https://twitter.com/qme_tw)
   1. **ブロックフィルタがメイン**
@@ -43,6 +35,13 @@
   1. Adblock Plus よりシンプルなアドオン「[Dir Up](http://www.schuzak.jp/dirup.html)」を開発されてます
 
 # 以下はメンテされてない &darr; &darr;
+
+#### [BlogRAM Filter List](http://blogram.net/2010/04/23/adblock/) by [@biz4g](https://twitter.com/biz4g)
+  1. 広告配信サーバーを **広範囲** にカバー
+  1. **正規表現** も使用
+  1. ブログパーツ等の **ブロック基準は厳しい** 
+  1. フィルタは用途別 **４分割** されている
+  1. （備考）携帯電話／スマホに詳しい
 
 ##### [Fanboy's Adblock List 日本版](http://www.fanboy.co.nz/adblock/)
   1. **2017-02-19 の更新で「Officially unsupported」**
