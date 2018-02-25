@@ -15,6 +15,8 @@
 #### [もちフィルタ等](http://pokapoka.html.xdomain.jp/) by [@mochi_adfilter](https://twitter.com/mochi_adfilter)
   1. 既存の **EasyList** と **豆腐フィルタ** からフィルタを厳選するとこから始まり、急速に改良を続けている
   1. ファイルが用途に応じて分割されているので、フィルタを最小化したい人に向いている
+  1. 「他のフィルタは不具合が多くて…」自分では修正方法がわからない場合は **FIXフィルタ** を利用するとよいかも
+  1. **HTML フィルタ記法** を積極活用(uBlock Origin 1.14.23b3 以降)
   1. [GitHub](https://github.com/eEIi0A5L/adblock_filter) で管理している
   1. (既存フィルタから派生してることをファイルヘッダに明示したほうが良いかも)
 
