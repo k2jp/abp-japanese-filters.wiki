@@ -12,7 +12,7 @@
 
 ## PC用
 
-#### [もちフィルタ等](http://pokapoka.shoooter.net/) by [@mochi_adfilter](https://twitter.com/mochi_adfilter)
+#### [もちフィルタ等](https://pokapoka.shoooter.net/) by [@mochi_adfilter](https://twitter.com/mochi_adfilter)
   1. 既存の **EasyList** と **豆腐フィルタ** からフィルタを厳選するとこから始まり、急速に改良を続けている
   1. ファイルが用途に応じて分割されているので、フィルタを最小化したい人に向いている
   1. 「他のフィルタは不具合が多くて…」自分では修正方法がわからない場合は **FIXフィルタ** を利用するとよいかも
